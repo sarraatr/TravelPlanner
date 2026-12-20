@@ -1,0 +1,11 @@
+@TravelPlannerAPI_HostAddress = http://localhost:5067
+
+GET {{TravelPlannerAPI_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{TravelPlannerAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
